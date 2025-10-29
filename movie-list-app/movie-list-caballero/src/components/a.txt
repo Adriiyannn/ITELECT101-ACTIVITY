@@ -1,0 +1,2 @@
+cd /d C:\Users\ccs\Desktop\movie-list-app\movie-list-app && npm install
+cd /d C:\Users\ccs\Desktop\movie-list-app\movie-list-app && npm run dev
